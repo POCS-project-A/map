@@ -18,7 +18,7 @@ npm run dev        # http://localhost:5173
 | API 기록 창 (왼쪽 아래) | 보임: 화면에서 오간 요청·응답 JSON 확인용 | 빌드에 들어가지 않음 |
 
 - 개발 모드에서도 모든 요청을 진짜 백엔드로 보내려면 `.env.example`을 `.env`로 복사하고 `VITE_USE_MOCK=false`.
-- 개발 모드의 `/api` 요청은 `http://localhost:8000`(FastAPI)으로 넘어간다 (`vite.config.ts`).
+- 개발 모드의 `/api` 요청은 `http://localhost:8300`(FastAPI)으로 넘어간다 (`vite.config.ts`).
 
 ## API 연결 구조
 
